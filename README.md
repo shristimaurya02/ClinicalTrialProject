@@ -13,16 +13,16 @@ There are 4 basic tables linked by `SubjID`:
 
 ## The 10 edit checks I wrote
 I added a few deliberate mistakes into the fake data and wrote SQL queries in `ClinicalTrialProject_EditChecks.sql` to catch them:
-1. Duplicate Subject IDs (`SUBJ-005` appears twice)
-2. Missing required fields (missing `Age` for `SUBJ-007`, missing `VisitDate` for `SUBJ-009`, missing `LabUnit` for `SUBJ-003`)
-3. Randomization date before consent date (`SUBJ-008`)
-4. Visits outside the allowed window (`SUBJ-002` came on Day 36, `SUBJ-006` came on Day 20)
-5. Out-of-range lab values missing a clinical significance flag (`SUBJ-001` ALT and `SUBJ-004` Hemoglobin)
-6. AE start date before consent date (`SUBJ-002`)
-7. Resolved AE with no end date (`SUBJ-003`)
-8. AE end date before start date (`SUBJ-004`)
-9. Serious AE marked as Mild (`SUBJ-006` - flagged to double-check)
-10. Orphan AE record where the `SubjID` isn't in `Subjects` (`SUBJ-999`)
+1. Duplicate Subject IDs
+2. Missing required fields
+3. Randomization date before consent date
+4. Visits outside the allowed window
+5. Out-of-range lab values missing a clinical significance flag
+6. AE start date before consent date
+7. Resolved AE with no end date
+8. AE end date before start date
+9. Serious AE marked as Mild 
+10. Orphan AE record where the `SubjID` isn't in `Subjects`
 
 ## Files
 - `ClinicalTrialProject.sql` - creates the `CDMProject` database, the 4 tables, and inserts the sample data.
