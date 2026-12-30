@@ -1,4 +1,4 @@
-USE CDMProject;
+Checks on ClinicalTrialProjects
 
 -- CHECK 1: Duplicate Subjects
 SELECT SubjID, COUNT(*) AS RecordCount
